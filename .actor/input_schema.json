@@ -1,0 +1,27 @@
+{
+  "title": "Sweep Web Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target URLs",
+      "type": "array",
+      "description": "One or more webpage URLs to extract clean Markdown, structured tables/card grids, and image/SVG assets from.",
+      "editor": "stringList",
+      "prefill": ["https://rowsweep.shop/"]
+    },
+    "includeTables": {
+      "title": "Extract HTML Tables & Repeating Card Grids",
+      "type": "boolean",
+      "description": "Auto-detect HTML tables and modern div/li product or directory cards.",
+      "default": true
+    },
+    "includeAssets": {
+      "title": "Sniff High-Res Images & Inline SVGs",
+      "type": "boolean",
+      "description": "Include high-resolution image URLs and raw inline SVG vector code.",
+      "default": true
+    }
+  },
+  "required": ["urls"]
+}
