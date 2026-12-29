@@ -1,0 +1,35 @@
+{
+  "name": "sweep-web-mcp",
+  "version": "1.0.0",
+  "description": "Local-first MCP Server & AI Agent Skill for clean Web-to-Markdown archiving, repeating card/table to CSV/JSON extraction, SVG/image sniffing, and offline ./assets/ bundle packaging (powered by RowSweep & ClipSweep).",
+  "type": "module",
+  "license": "MIT",
+  "author": "RowSweep <zq15189325783@gmail.com>",
+  "homepage": "https://rowsweep.shop/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AICoding-Max/sweep-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "agent-skill",
+    "web-to-markdown",
+    "table-extractor",
+    "web-scraping",
+    "obsidian",
+    "claude-code",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "sweep-mcp": "./bin/sweep-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/sweep-mcp.mjs",
+    "test": "node ./test/verify_mcp.mjs"
+  }
+}

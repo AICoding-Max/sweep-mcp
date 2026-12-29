@@ -1,0 +1,35 @@
+{
+  "actorSpecification": 1,
+  "name": "sweep-web-extractor",
+  "title": "Sweep Web-to-Markdown, Card Grid Table & SVG Extractor (MCP Ready)",
+  "description": "Extracts clean LLM-ready GFM Markdown, repeating product card grids, HTML tables, high-res images, and inline SVGs from any URL. Ready for AI Agents & Apify MCP Server.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "./Dockerfile",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Extracted Pages & Structured Datasets",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["url", "title", "estimatedTokens", "tableCount", "assetCount", "markdown"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "url": { "label": "URL", "format": "link" },
+              "title": { "label": "Page Title", "format": "text" },
+              "estimatedTokens": { "label": "Est. LLM Tokens", "format": "number" },
+              "tableCount": { "label": "Tables / Card Grids", "format": "number" },
+              "assetCount": { "label": "Images & SVGs", "format": "number" },
+              "markdown": { "label": "Clean Markdown", "format": "text" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

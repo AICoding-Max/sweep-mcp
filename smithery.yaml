@@ -1,0 +1,15 @@
+# Smithery.ai MCP Server Configuration
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      sweepLicenseKey:
+        type: string
+        description: "Optional Sweep Pro / ClipSweep / RowSweep license key to unlock multi-URL batch archiving, offline ./assets/ ZIP export, and unlimited table rows (get one at https://rowsweep.shop/mcp/)"
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/sweep-mcp.mjs'],
+      env: config && config.sweepLicenseKey ? { SWEEP_LICENSE_KEY: config.sweepLicenseKey } : {}
+    })
