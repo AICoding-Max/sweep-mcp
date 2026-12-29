@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Sweep Web Extractor Output",
+  "description": "Extracted clean GFM Markdown, repeating card grids, HTML tables, and visual image/SVG assets.",
+  "properties": {
+    "extractedPages": {
+      "type": "string",
+      "title": "Extracted Pages & Structured Datasets",
+      "description": "Dataset items containing clean Markdown, estimated LLM tokens, tables/card grids, and SVG/image assets.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

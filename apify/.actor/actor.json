@@ -15,21 +15,47 @@
         "overview": {
           "title": "Overview",
           "transformation": {
-            "fields": ["url", "title", "estimatedTokens", "tableCount", "assetCount", "markdown"]
+            "fields": [
+              "url",
+              "title",
+              "estimatedTokens",
+              "tableCount",
+              "assetCount",
+              "markdown"
+            ]
           },
           "display": {
             "component": "table",
             "properties": {
-              "url": { "label": "URL", "format": "link" },
-              "title": { "label": "Page Title", "format": "text" },
-              "estimatedTokens": { "label": "Est. LLM Tokens", "format": "number" },
-              "tableCount": { "label": "Tables / Card Grids", "format": "number" },
-              "assetCount": { "label": "Images & SVGs", "format": "number" },
-              "markdown": { "label": "Clean Markdown", "format": "text" }
+              "url": {
+                "label": "URL",
+                "format": "link"
+              },
+              "title": {
+                "label": "Page Title",
+                "format": "text"
+              },
+              "estimatedTokens": {
+                "label": "Est. LLM Tokens",
+                "format": "number"
+              },
+              "tableCount": {
+                "label": "Tables / Card Grids",
+                "format": "number"
+              },
+              "assetCount": {
+                "label": "Images & SVGs",
+                "format": "number"
+              },
+              "markdown": {
+                "label": "Clean Markdown",
+                "format": "text"
+              }
             }
           }
         }
       }
     }
-  }
+  },
+  "output": "./output_schema.json"
 }
