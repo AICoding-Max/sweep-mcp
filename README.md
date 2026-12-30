@@ -54,14 +54,24 @@ Copy `skills/sweep-web-extractor` into `~/.claude/skills/` or `~/.agents/skills/
 
 ---
 
-## Unlock Sweep Pro (One-Time Lifetime, Zero Subscription)
+## Unlock Sweep Pro & Explore the 5+1 Local-First Ecosystem
 
-Already own **RowSweep Pro**, **ClipSweep Pro**, or the **Sweep Suite Bundle**? **Your existing license key works out of the box in `sweep-web-mcp`!**
+Already own **RowSweep Pro**, **ClipSweep Pro**, or the **Sweep Ultimate 5-in-1 Suite**? **Your existing license key works out of the box in `sweep-web-mcp`!**
 
-- **Sweep Pro Key ($19 Lifetime · 20% OFF Launch Code: `LAUNCH20`)**: [https://rowsweep.shop/mcp/](https://rowsweep.shop/mcp/)
-- **Browser Extensions**:
-  - [ClipSweep on Chrome Web Store](https://chromewebstore.google.com/detail/cjdnakcbejmpjaleeaananfnknkjonba) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/oocidbjnbldjhinfkmecopjjelggniog)
-  - [RowSweep on Chrome Web Store](https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb)
+- **★ Get Sweep Ultimate 5-in-1 Suite ($49 Lifetime · Extra 20% OFF Code: `LAUNCH20`)**: [**Official Creem Store →**](https://l.creem.io/rowsweep-github)
+- **Single Extension / MCP Pro Key ($19 One-Time Lifetime, Zero Subscription)**: [https://l.creem.io/rowsweep-github](https://l.creem.io/rowsweep-github)
+- **Official Directories**: [Glama.ai MCP Directory](https://glama.ai/mcp/servers/AICoding-Max/sweep-mcp) · [Apify Store (`rowsweep/sweep-mcp`)](https://apify.com/rowsweep/sweep-mcp) · [Official Portal (`rowsweep.shop`)](https://rowsweep.shop/)
+
+| Tool | Focus | Install / Docs |
+| :--- | :--- | :--- |
+| **RowSweep** | Repeating `div` card grids & HTML tables → clean UTF-8 CSV / Excel TSV | [Chrome Store](https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl) · [Edge Store](https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb) · [Docs](https://rowsweep.shop/) |
+| **ClipSweep** | Offline Markdown + local `./assets/` PNG/SVG ZIP bundles for Obsidian & LLMs | [Chrome Store](https://chromewebstore.google.com/detail/cjdnakcbejmpjaleeaananfnknkjonba) · [Edge Store](https://microsoftedge.microsoft.com/addons/detail/oocidbjnbldjhinfkmecopjjelggniog) · [Docs](https://rowsweep.shop/clipsweep/) |
+| **ChatSweep** | Floating AI Chat TOC outline, `/{{variable}}` prompts & no-break PDF export | [Docs & Download](https://rowsweep.shop/chatsweep/) |
+| **SnapSweep** | Full-page screenshots, 1-click auto privacy redaction & Apple glass mockups | [Edge Store](https://microsoftedge.microsoft.com/addons/detail/gcjcppclmacoenahoaokfeocehfmkghg) · [Docs](https://rowsweep.shop/snapsweep/) |
+| **StyleSweep** | 60fps hover CSS inspector, standalone HTML+CSS / Tailwind & color palettes | [Edge Store](https://microsoftedge.microsoft.com/addons/detail/idofdfpacegdoedmoiapggabpkechlhg) · [Docs](https://rowsweep.shop/stylesweep/) |
+| **Sweep MCP** | Zero-dependency stdio MCP Server & `SKILL.md` for Cursor, Claude & Windsurf | [MCP Docs](https://rowsweep.shop/mcp/) |
+
+- **Creators & Affiliates**: Earn **30% lifetime commission** (180-day cookie, auto-approved) → [Join Sweep Affiliate Program](https://affiliates.creem.io/join/rowsweep)
 
 ## License
 
